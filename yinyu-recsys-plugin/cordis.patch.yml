@@ -1,0 +1,3 @@
+- insert:
+    - id: yinyu-recsys
+      name: '@local/yinyu-recsys'

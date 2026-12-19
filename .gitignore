@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 模型工件（由 train.py 重新生成，体积大，不入库）
+output/artifacts/
+output/*.log
+
+# 数据备份
+data/*.bak
+data/*.old
+
+# 报告/答辩编译产物（源码保留，.md 保留）
+report/*.pptx
+report/*.docx
+
+# 截图工具残留（Chrome 用户数据）
+report/shots/profile/
+
+# design-taste 技能元数据（站点不需要）
+web/.taste-skill/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

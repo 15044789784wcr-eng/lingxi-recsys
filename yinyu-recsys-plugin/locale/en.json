@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Yinyu recsys sidebar",
+    "description": "Adds a floating pill button at the bottom-right of the conversation: it reads 不知道从哪里开始？ on a new conversation and 还想继续创作？ after one. Clicking opens a right-side drawer embedding the Yinyu prompt-recommendation web app (http://127.0.0.1:8022) with all its operations, plus a Reload button. Close it with the X, the scrim, or Escape (Escape works while focus is on the drawer frame; when focus is inside the embedded page, use the X or scrim)."
+  }
+}
